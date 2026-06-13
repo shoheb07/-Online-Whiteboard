@@ -1,0 +1,22 @@
+body{
+    margin:0;
+    overflow:hidden;
+    font-family:Arial;
+}
+
+.toolbar{
+    background:#222;
+    padding:10px;
+    display:flex;
+    gap:15px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+canvas{
+    background:white;
+    display:block;
+}
